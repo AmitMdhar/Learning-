@@ -1,0 +1,36 @@
+/* 
+selector{
+property:value;
+}
+
+selector types
+a.element selector
+b.id selector
+c.class selctor
+d.group selector
+
+type of css:
+a. internal css
+css which is applied inside head tag using style tag
+
+b.external css 
+in it we create a seperate css file called style.css and link it inside
+the head tag using the link tag i.e. (<link>)
+*/
+    h2{
+        color:green
+    }
+    
+    #box{
+        border: 2px solid;
+    }
+    .class{
+        color: purple;
+    }
+    .nepal{
+        font-size: 50px;
+    }
+
+h1{
+    color:red;
+}

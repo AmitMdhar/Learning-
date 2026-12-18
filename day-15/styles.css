@@ -1,0 +1,24 @@
+body{
+    /* background-color: aqua;
+    color: white;
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVCQcPvj-6qS9elSqeanvBzetbKQ5NQIPUtC9BziHrzw&s=10");
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    background-attachment: fixed;
+    background-size: cover; */
+    /* shorthand property for css backgrounds */
+    /* background:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVCQcPvj-6qS9elSqeanvBzetbKQ5NQIPUtC9BziHrzw&s=10")
+    no-repeat center fixed;
+    background-size: cover; */
+    /* border-width: 2px;
+    border-style: solid;
+    border-color: red;
+    border-radius: 10px; */
+    /* shorthand property */
+    border: 2px solid red ;
+
+}
+/* shortcut keys */
+/* ctrl + / -comment */
+/* ctrl + \ -split the editor */

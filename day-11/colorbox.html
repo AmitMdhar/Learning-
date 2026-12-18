@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+           table,
+        th,
+        td {
+            border: 2px solid;
+            border-collapse: collapse;
+        }
+
+        td ,th{
+            height: 50px;
+            width: 50px;
+        }
+        
+
+        .box{
+            display: flex;
+            height: fit-content;
+            width: fit-content;
+            border:none;    
+        }
+    </style>
+</head>
+<body>
+    <br>
+
+    <table class="box">
+        <tr>
+        <th style="background-color: blue;" rowspan="6">
+        
+        </th>
+
+        <td style="background-color: red;"colspan="6"></td>
+        <td style="background-color: black ;
+        border-left-color:black"rowspan="6"></td>
+        </tr>
+        <tr >
+            <td style="border-right-color: white;
+            height: 150px;
+            width: 150px;"></td>
+            
+        </tr>
+        
+      
+        <tr>
+          
+            <td style="background-color: green;" colspan="5"></td>
+        </tr>
+    </table>
+</body>
+</html>
