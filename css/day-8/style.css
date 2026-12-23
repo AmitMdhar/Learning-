@@ -1,0 +1,14 @@
+.child{
+background-color: yellowgreen;
+color: white;
+padding: 10px;
+text-align: center;
+}
+.grid-container{
+    display: grid;
+    /* grid-template-columns: repeat(4,20%);
+     */
+     grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    grid-template-rows: 300px 100px;
+}
